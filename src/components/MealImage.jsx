@@ -34,7 +34,7 @@ export default function MealImage({ recipeId, image, size = "sm", className = ""
         size === "lg" ? "w-full h-48" : "w-16 h-16 sm:w-20 sm:h-20"
       } ${className}`}>
         <img
-          src={image}
+          src={`${import.meta.env.BASE_URL}${image.replace(/^\//, '')}`}
           alt=""
           className="w-full h-full object-cover"
         />
